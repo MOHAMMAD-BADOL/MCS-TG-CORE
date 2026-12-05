@@ -1,0 +1,4 @@
+{
+  "bannedUIDs": ["1000123456789", "1000987654321"],
+  "reason": "You are globally banned by MCS."
+}
