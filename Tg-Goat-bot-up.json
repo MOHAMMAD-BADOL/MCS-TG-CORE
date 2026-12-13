@@ -8,9 +8,12 @@
   "update_message": "এই বটটি আর চলবে না।\nলোকাল ভার্সন: {local}\nপ্রয়োজনীয় ভার্সন: {version}\n\nমেইন রিপো থেকে সঠিক আপডেট নিন:\n{repo}",
   "global_kill": false,
   "kill_message": "এই ইনস্ট্যান্স মেইন ওনার (MOHAMMAD BADOL) কর্তৃক বন্ধ করা হয়েছে।",
-  "banned_user_ids": [],
+  "banned_user_ids": [
+    "1000000001",
+    "1000000002"
+  ],
   "user_ban_message": "⛔ আপনাকে গ্লোবাল ব্যান করা হয়েছে।\nআপনি এই বট (Tg Goat Bot V2) ব্যবহার করতে পারবেন না।\n\nমেইন ওনার: {owner_name}\nওনার আইডি: {owner_id}",
   "banned_bot_ids": [],
   "banned_token_hashes": [],
-  "check_interval_minutes": 45
+  "check_interval_minutes": 5
 }
