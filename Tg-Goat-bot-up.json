@@ -3,7 +3,7 @@
   "owner_name": "MOHAMMAD BADOL",
   "owner_id": "6954597258",
   "main_repo": "https://github.com/MOHAMMAD-BADOL/Tg-Goat-Bot-V2",
-  "min_version": "1.0.0",
+  "min_version": "1.1.0",
   "force_update": true,
   "update_message": "This bot is no longer allowed to run.\nLocal version: {local}\nRequired version: {version}\n\nPlease update from the main repository:\n{repo}",
   "global_kill": false,
